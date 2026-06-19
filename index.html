@@ -19,8 +19,7 @@
          </div>
 
 <nav class="nav-links" id="nav-links">
-            <div class="close-menu" id="close-menu">
-                <i class="fas fa-times"></i>
+           
            <a href="#">About</a>
            <a href="#">Blog</a>
            <a href="#">Pricing</a>
@@ -30,10 +29,14 @@
          <a href="#" class="btn-signup">Sign Up</a>
 
 
+         </nav>
+ <button class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
 
         
    
-      </nav>  
+     
 
         </header>
 
@@ -449,7 +452,12 @@
     </div>
 </footer>
 
-
+<script>
+    function toggleMenu() {
+        const navLinks = document.getElementById('nav-links');
+        navLinks.classList.toggle('active');
+    }
+</script>
 
 </body>
 </html>
