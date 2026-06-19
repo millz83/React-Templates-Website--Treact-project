@@ -78,7 +78,7 @@ Container to hold the image and text side-by-side
 .navbar {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 24px 32px;
+  padding: 32px 40px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -90,7 +90,8 @@ Container to hold the image and text side-by-side
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 50px;
+ 
 }
 
 
@@ -108,16 +109,6 @@ Container to hold the image and text side-by-side
 
 
 
-.close-menu {
-  display:flex;
-  align-items: center;
-  gap:32px;
-}
-
-
-.close-menu i {
-  display:none;
-}
 
 .nav-links.active {
   display:flex;
@@ -148,9 +139,22 @@ Container to hold the image and text side-by-side
     background-color:#5011cc;
     cursor: pointer;
 
+}
 
+.hamburger {
+  display:none;
+  background: none; 
+  border: none;
+  font-size:28px;
+  color:#243e63;
+  cursor: pointer;
 
 }
+
+
+
+
+
 .hero {
   max-width: 1200px;
   display: flex;
@@ -1408,3 +1412,30 @@ footer {
   }
 }
 
+
+
+@media (max-width:760px) {
+  .hamburger {
+    display:block;
+  }
+
+  .nav-links {
+    display:none;
+  }
+
+  .nav-links.active {
+    display:flex;
+    flex-direction: colu;
+    align-items: center;
+    gap:24px;
+    position: absolute;
+    top:90%;
+    left:20px;
+    right:20px;
+    background:#fff;
+    padding:40px 20px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+}
